@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/animal_ark_proposal.html"
+    }
+  ]
+}
